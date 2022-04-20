@@ -6,5 +6,5 @@
 
 
 ### 관련 링크
-https://sass-lang.com/documentation/js-api
-https://itnext.io/the-css-preprocessor-dilemma-node-sass-or-dart-sass-32a0a096572
+- https://sass-lang.com/documentation/js-api
+- https://itnext.io/the-css-preprocessor-dilemma-node-sass-or-dart-sass-32a0a096572
