@@ -8,3 +8,11 @@ Jetpack Compose는 네이티브 UI를 빌드하기 위한 Android의 최신 도�
 
 https://developer.android.com/jetpack
 https://blog.mathpresso.com/jetpack-compose-%EB%A1%9C-%EA%B8%B0%EB%8A%A5%EC%A0%84%EC%B2%B4%EB%A5%BC-refactoring-%ED%95%B4%EB%B3%B4%EC%9E%90-2b921c624e80
+
+### [Airtable](https://www.airtable.com/) 
+
+Airtable은 중소기업 및 대기업 내 부서를 대상으로 하는 클라우드 기반 프로젝트 관리 솔루션입니다. 이 시스템은 주로 데이터 구성 및 협업에 중점을 둡니다. 시스템은 스프레드시트 형식을 사용하여 데이터를 구성합니다.
+
+에어테이블이 관리툴로서 엑셀이나 구글시트와 가장 큰 차이점은 "각 필드에 대해 속성을 부여함으로써 사용자가 다양한 형태로의 뷰(view)로 변형하려 사용" 할 수 있다는 점이다. 
+
+비슷한 툴로는 [Zenkit](https://zenkit.com/ko/) 가 있다. 
